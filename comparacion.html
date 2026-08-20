@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antes vs Después — CSS puro vs Tailwind</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Mismo output.css generado por el CLI de Tailwind -->
+<link href="./output.css" rel="stylesheet">
+
+<!-- ============================================================
+     "ANTES": CSS tradicional escrito a mano.
+     Esto es lo que Tailwind reemplaza: una hoja de estilos
+     separada, con una clase semántica (.btn-clasico) que hay
+     que ir a buscar a OTRO archivo para saber qué hace.
+============================================================= -->
+<style>
+  .btn-clasico {
+    background-color: #C08552;
+    color: #0c0a09;
+    font-weight: 600;
+    padding: 12px 32px;
+    border-radius: 9999px;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .btn-clasico:hover {
+    background-color: #4FD1C5;
+    transform: scale(1.05);
+  }
+</style>
+</head>
+
+<body class="bg-base text-stone-100 font-body min-h-screen flex flex-col items-center justify-center px-6 py-16">
+
+  <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 gap-10">
+
+    <!-- ======================= ANTES ======================= -->
+    <div class="bg-surface border border-stone-800 rounded-2xl p-8 text-center">
+      <span class="font-display text-trace text-xs tracking-widest uppercase">// antes</span>
+      <h2 class="mt-2 text-lg font-semibold text-stone-50">CSS puro</h2>
+      <p class="mt-1 text-sm text-stone-400">1 clase en el HTML + 14 líneas en otro archivo</p>
+
+      <div class="mt-6">
+        <button class="btn-clasico">Solicitar diagnóstico</button>
+      </div>
+
+      <pre class="mt-6 text-left text-xs bg-black/40 rounded-lg p-4 overflow-x-auto text-stone-400"><code>&lt;button class="btn-clasico"&gt;
+  Solicitar diagnóstico
+&lt;/button&gt;
+
+/* en styles.css */
+.btn-clasico {
+  background-color: #C08552;
+  color: #0c0a09;
+  font-weight: 600;
+  padding: 12px 32px;
+  border-radius: 9999px;
+  transition: background-color .3s,
+              transform .3s;
+}
+.btn-clasico:hover {
+  background-color: #4FD1C5;
+  transform: scale(1.05);
+}</code></pre>
+    </div>
+
+    <!-- ======================= DESPUÉS ======================= -->
+    <div class="bg-surface border border-copper rounded-2xl p-8 text-center">
+      <span class="font-display text-trace text-xs tracking-widest uppercase">// después</span>
+      <h2 class="mt-2 text-lg font-semibold text-stone-50">Tailwind CSS</h2>
+      <p class="mt-1 text-sm text-stone-400">Todo el estilo vive en el propio HTML</p>
+
+      <div class="mt-6">
+        <button class="bg-copper hover:bg-trace text-stone-950 font-semibold
+                        px-8 py-3 rounded-full transition-all duration-300
+                        hover:scale-105">
+          Solicitar diagnóstico
+        </button>
+      </div>
+
+      <pre class="mt-6 text-left text-xs bg-black/40 rounded-lg p-4 overflow-x-auto text-stone-400"><code>&lt;button class="bg-copper hover:bg-trace
+  text-stone-950 font-semibold px-8 py-3
+  rounded-full transition-all duration-300
+  hover:scale-105"&gt;
+  Solicitar diagnóstico
+&lt;/button&gt;
+
+<span class="text-trace">/* no se necesita otro archivo */</span></code></pre>
+    </div>
+
+  </div>
+
+  <!-- Botón de regreso -->
+  <a href="index.html"
+     class="mt-12 text-stone-400 hover:text-copper transition-colors duration-300 text-sm">
+    ← Volver al inicio
+  </a>
+
+</body>
+</html>

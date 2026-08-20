@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CircuitoVivo — Diagnóstico Electrónico & Electromecánica</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Este es el CSS que va a generar el CLI de Tailwind -->
+<link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-base text-stone-100 font-body">
+
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+    <span class="font-display text-trace text-sm tracking-[0.3em] uppercase mb-4">
+      // diagnóstico técnico
+    </span>
+    <h1 class="font-display text-4xl md:text-6xl font-bold text-stone-50 leading-tight max-w-3xl">
+      Encendemos lo que <span class="text-copper">no enciende</span>
+    </h1>
+    <p class="mt-6 text-stone-400 max-w-xl text-base md:text-lg">
+      Diseño y diagnóstico de circuitos electrónicos, electromecánica de motos
+      y soporte de redes — todo bajo un mismo taller técnico.
+    </p>
+    <a href="#servicios" class="mt-10 inline-block bg-copper hover:bg-trace text-base font-semibold text-stone-950 px-8 py-3 rounded-full transition-all duration-300 hover:scale-105">
+      Ver servicios
+    </a>
+  </section>
+
+  <section id="servicios" class="px-6 pb-24 md:pb-32">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+      <div class="bg-surface border border-stone-800 rounded-2xl p-8 hover:border-copper transition-colors duration-300">
+        <span class="text-trace font-display text-xs tracking-widest">// circuitos</span>
+        <h3 class="mt-3 text-xl font-semibold text-stone-50">Circuitos & Electrónica</h3>
+        <p class="mt-2 text-sm text-stone-400">
+          Diseño, armado y diagnóstico de circuitos con sensores (LDR, termistores), relés, transistores y microcontroladores.
+        </p>
+      </div>
+
+      <div class="bg-surface border border-stone-800 rounded-2xl p-8 hover:border-copper transition-colors duration-300">
+        <span class="text-trace font-display text-xs tracking-widest">// electromecánica</span>
+        <h3 class="mt-3 text-xl font-semibold text-stone-50">Electromecánica de Motos</h3>
+        <p class="mt-2 text-sm text-stone-400">
+          Diagnóstico de sistemas de encendido: sensores CKP, bobinas, ECU y circuitos eléctricos de motocicletas.
+        </p>
+      </div>
+
+      <div class="bg-surface border border-stone-800 rounded-2xl p-8 hover:border-copper transition-colors duration-300">
+        <span class="text-trace font-display text-xs tracking-widest">// redes</span>
+        <h3 class="mt-3 text-xl font-semibold text-stone-50">Redes & Infraestructura</h3>
+        <p class="mt-2 text-sm text-stone-400">
+          Configuración DHCP, DNS y VoIP para pequeñas y medianas redes.
+        </p>
+      </div>
+
+    </div>
+    <!-- Botón hacia la página de comparación -->
+    <div class="text-center mt-16">
+      <a href="comparacion.html"
+         class="inline-block border border-trace text-trace font-semibold
+                px-8 py-3 rounded-full hover:bg-trace hover:text-stone-950
+                transition-all duration-300">
+        Ver comparación: CSS puro vs Tailwind
+      </a>
+    </div>
+    
+  </section>
+
+</body>
+</html>
